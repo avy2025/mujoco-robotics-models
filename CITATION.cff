@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "MuJoCo Robotics Models"
+abstract: "A collection of high-quality robot models in MuJoCo MJCF format for simulation and control research."
+authors:
+  - family-names: "MuJoCo Robotics Models Contributors"
+repository-code: "https://github.com/YOUR_USERNAME/mujoco-robotics-models"
+keywords:
+  - robotics
+  - mujoco
+  - simulation
+  - robot-models
+  - mjcf
+license: MIT
+version: 1.0.0
+date-released: 2026-01-23
