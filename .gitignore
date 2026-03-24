@@ -38,3 +38,11 @@ Thumbs.db
 
 # MuJoCo
 *.mjb
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Output
+videos/
